@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.vscode/
+.idea/
+*.log
+*~
+/results/*
+!/results/benchmark/
+!/results/multiview/
+/results/benchmark/preview.png
+!/results/adjacent/
