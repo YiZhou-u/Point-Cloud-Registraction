@@ -1,4 +1,4 @@
-# Point Cloud Registration · 多视角三维点云配准
+<img width="1485" height="1215" alt="image" src="https://github.com/user-attachments/assets/93306eac-8486-4219-9d3a-7b555e7ffab6" /># Point Cloud Registration · 多视角三维点云配准
 
 使用 Stanford Bunny 的真实扫描数据，对比 **ICP、FPFH + RANSAC、CC-RANSAC 和 PointNet++** 在不同视角下的刚体配准表现。项目提供 7 条配准流程、交互式可视化和可复现的批量评测。批量评测保存每个有效结果的 4×4 源到目标变换矩阵。
 
@@ -30,7 +30,9 @@
 | bun315 → bun270 | 44.80° | 86.1% | 3/3 | 0.134° | 0.000395 |
 | bun000 → bun315 | 45.21° | 97.9% | 3/3 | 0.059° | 0.000106 |
 
-![三组相邻视角的输入、CC-RANSAC 估计与参考位姿](results/adjacent/cc_cases.png)
+三组相邻视角的输入、CC-RANSAC 估计与参考位姿
+<img width="1485" height="1215" alt="image" src="https://github.com/user-attachments/assets/bf1678c6-365b-4ac3-b97d-380f2907087d" />
+
 
 每行对应一组扫描，从左到右依次为配准前、CC-RANSAC 配准后和参考位姿。橙色为源点云，蓝色为目标点云，浅色为投影重叠区。图中使用种子 42，表中误差为各组三次运行的中位数。
 
