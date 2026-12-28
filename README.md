@@ -1,4 +1,4 @@
-<img width="1485" height="1215" alt="image" src="https://github.com/user-attachments/assets/93306eac-8486-4219-9d3a-7b555e7ffab6" /># Point Cloud Registration · 多视角三维点云配准
+# Point Cloud Registration · 多视角三维点云配准
 
 使用 Stanford Bunny 的真实扫描数据，对比 **ICP、FPFH + RANSAC、CC-RANSAC 和 PointNet++** 在不同视角下的刚体配准表现。项目提供 7 条配准流程、交互式可视化和可复现的批量评测。批量评测保存每个有效结果的 4×4 源到目标变换矩阵。
 
