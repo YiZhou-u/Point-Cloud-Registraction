@@ -36,7 +36,6 @@
 
 每行对应一组扫描，从左到右依次为配准前、CC-RANSAC 配准后和参考位姿。橙色为源点云，蓝色为目标点云，浅色为投影重叠区。图中使用种子 42，表中误差为各组三次运行的中位数。
 
-[逐次指标与矩阵](results/adjacent/metrics.csv) · [七种方法汇总](results/adjacent/summary.csv) · [各组成功次数](results/adjacent/success.svg)
 
 ### 扩展测试与适用范围
 
@@ -58,11 +57,13 @@
 
 表中误差和耗时均为中位数。点对面 ICP 在 `bun000 → chin` 的三次运行中均未找到有效对应，计为失败。该方法的误差统计使用其余 27 个有效矩阵。
 
-![各视角下七种方法的成功次数，满分三次](results/multiview/success.svg)
+各视角下七种方法的成功次数，满分三次
+
+<img width="1130" height="586" alt="image" src="https://github.com/user-attachments/assets/a6b2ea83-3967-442c-90b5-b369c1f934af" />
+
 
 每格为该点云对的成功次数，范围为 0 到 3。P2P 和 P2L 分别表示点对点和点对面 ICP。Angle 为参考旋转角，Overlap 为参考变换下的单向重叠率。
 
-[各方法汇总](results/multiview/summary.csv) · [各视角成功次数](results/multiview/pairs.csv) · [逐次指标、异常与变换矩阵](results/multiview/metrics.csv)
 
 #### 大角度与低重叠场景
 
@@ -70,7 +71,10 @@
 - **约 90° 的水平旋转**　仅 `bun090 → bun180` 三次均成功。`bun000 → bun090` 和 `bun180 → bun270` 六次全部失败。三组参考重叠率都在 61% 到 66.1% 之间，单看旋转角和重叠率无法区分成败。
 - **顶部与局部扫描**　`bun045 → top3`、`bun000 → chin` 和 `bun180 → ear_back` 全部成功。`bun000 → top2` 的参考重叠率仅 22.7%，七种方法均未达标。
 
-![约 90 度水平旋转的三组 CC-RANSAC 测试](results/multiview/cc_cases.png)
+约 90 度水平旋转的三组 CC-RANSAC 测试
+
+<img width="1485" height="1215" alt="image" src="https://github.com/user-attachments/assets/3d69a238-6f90-471a-8994-caa1c7bda056" />
+
 
 *从左至右为原始点云、CC-RANSAC 最终位姿和参考位姿。所有行均取种子 42，左侧标注参考重叠率及旋转误差。*
 
